@@ -6,7 +6,7 @@
 
 一个严格筛选的 Cloudflare AI / Agent / MCP 开源项目导航。这里不是泛 AI 工具大全，只收录与 Cloudflare 部署、运行时或数据基础设施有明确关系的项目。
 
-最后审核：2026-06-30
+最后审核：2026-07-04
 
 ## 为什么做这个列表
 
@@ -80,6 +80,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [Teycir/ArxivExplorer](https://github.com/Teycir/ArxivExplorer) | 面向 arXiv 论文的 AI 语义搜索。 | Workers, semantic search | Medium | Active | Medium |
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | 带 AI 搜索和 OAuth 的边缘博客。 | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | 带明确安全护栏、可审计的 RAG 聊天机器人。 | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
+| [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | 基于 Workers 的每日 AI 资讯聚合与摘要生成流水线。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 
 ## Workers 上的 Agent
 
@@ -97,6 +98,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [marceloeatworld/clopinette-ai](https://github.com/marceloeatworld/clopinette-ai) | 带记忆和机器人集成的多模态 AI Agent。 | Workers, Durable Objects, Workers AI, AutoRAG | Hard | Active | Medium |
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | 可自托管在 Cloudflare 上的个人 AI Agent 操作环境。 | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | 会规划、搜索并生成带引用报告的 Web research agent。 | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
+| [kentcdodds/kody](https://github.com/kentcdodds/kody) | 基于 Workers 和 MCP 的实验性个人助手平台。 | Workers, MCP, Remix, packages | Hard | Active | Medium |
 
 ## Cloudflare 上的 MCP
 
@@ -110,6 +112,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [dinasaur404/BestReads-MCP-Server](https://github.com/dinasaur404/BestReads-MCP-Server) | 基于 Workers 的远程 MCP 服务器。 | Workers, MCP | Medium | Active | Medium |
 | [omarshahine/fastmail-mcp-remote](https://github.com/omarshahine/fastmail-mcp-remote) | 使用 Cloudflare Access OAuth 的 Fastmail 远程 MCP 服务器。 | Workers, Access OAuth, MCP | Medium | Active | Medium |
 | [miantiao-me/github-stars](https://github.com/miantiao-me/github-stars) | 通过 MCP 对 GitHub starred repositories 进行自然语言搜索。 | Workers, MCP, R2, AutoRAG | Medium | Active | Medium |
+| [basgr/cf-webmcp](https://github.com/basgr/cf-webmcp) | 通过一个 Worker 配置为网站添加 WebMCP manifest 和 agent catalog。 | Workers, WebMCP, well-known routes | Medium | Active | Low |
 
 ## 存储与记忆
 
@@ -120,6 +123,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [synapse-ai-labs/synapse-api](https://github.com/synapse-ai-labs/synapse-api) | 使用 Vectorize 和 OpenAI 的 Serverless Embeddings API。 | Workers, D1, Vectorize | Medium | Stable | Medium |
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | 带 RAG 和 Agent 的实时消息应用。 | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Cloudflare 原生个人知识系统，支持 Memos API 和 MCP 子集。 | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
+| [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | 面向 AI 客户端的长期记忆内核，支持定时记忆抽取。 | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
 
 ## 模板与脚手架
 
@@ -128,6 +132,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [louisbrulenaudet/genai-api](https://github.com/louisbrulenaudet/genai-api) | Workers + Gemini API 模板。 | Workers, AI Gateway, Hono | Easy | Active | Medium |
 | [nuxt-hub/core](https://github.com/nuxt-hub/core) | 为 Nuxt 增加数据库、KV、对象存储、缓存和 AI 集成的模块。 | D1, KV, R2, Workers AI | Medium | Active | Low |
 | [JSONbored/opennextjs-cli](https://github.com/JSONbored/opennextjs-cli) | 面向 Workers 上 OpenNext.js 的 CLI/TUI，并带 MCP 能力。 | Workers, OpenNext, MCP | Medium | Active | Low |
+| [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | 自托管项目管理器，包含看板、客户请求和内置 MCP server。 | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | 在 Workers 上编译 Agent 生成的 Svelte UI。 | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | 适用于浏览器、Workers 和 Node 的小型 WASM 工具调用 Transformer 运行时。 | Workers, WASM | Hard | Active | Low |
 

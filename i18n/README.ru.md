@@ -6,7 +6,7 @@
 
 Строго отобранный каталог open-source проектов Cloudflare AI / Agent / MCP. Это не общий список AI-инструментов: сюда входят только проекты с явной связью с деплоем, runtime или data-инфраструктурой Cloudflare.
 
-Последняя проверка: 2026-06-30
+Последняя проверка: 2026-07-04
 
 ## Зачем нужен этот список
 
@@ -80,6 +80,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [Teycir/ArxivExplorer](https://github.com/Teycir/ArxivExplorer) | AI-enhanced semantic search для arXiv papers. | Workers, semantic search | Medium | Active | Medium |
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | Edge blog с AI search и OAuth. | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | Аудируемый RAG-чатбот с явными safety guardrails. | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
+| [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily pipeline для агрегации и суммаризации AI-новостей на Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 
 ## Agents на Workers
 
@@ -97,6 +98,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [marceloeatworld/clopinette-ai](https://github.com/marceloeatworld/clopinette-ai) | Мультимодальный AI agent с memory и bot integrations. | Workers, Durable Objects, Workers AI, AutoRAG | Hard | Active | Medium |
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | Персональная среда AI agent, self-hosted в аккаунте Cloudflare. | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | Web research agent, который планирует, ищет и пишет отчеты с цитатами. | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
+| [kentcdodds/kody](https://github.com/kentcdodds/kody) | Экспериментальная платформа персонального ассистента на Workers и MCP. | Workers, MCP, Remix, packages | Hard | Active | Medium |
 
 ## MCP на Cloudflare
 
@@ -110,6 +112,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [dinasaur404/BestReads-MCP-Server](https://github.com/dinasaur404/BestReads-MCP-Server) | Remote MCP server на Workers. | Workers, MCP | Medium | Active | Medium |
 | [omarshahine/fastmail-mcp-remote](https://github.com/omarshahine/fastmail-mcp-remote) | Fastmail remote MCP с Cloudflare Access OAuth. | Workers, Access OAuth, MCP | Medium | Active | Medium |
 | [miantiao-me/github-stars](https://github.com/miantiao-me/github-stars) | Поиск на естественном языке по GitHub starred repositories через MCP. | Workers, MCP, R2, AutoRAG | Medium | Active | Medium |
+| [basgr/cf-webmcp](https://github.com/basgr/cf-webmcp) | Добавляет WebMCP manifests и agent catalogs на сайты через одну Worker-конфигурацию. | Workers, WebMCP, well-known routes | Medium | Active | Low |
 
 ## Хранилище и память
 
@@ -120,6 +123,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [synapse-ai-labs/synapse-api](https://github.com/synapse-ai-labs/synapse-api) | Serverless embeddings API с Vectorize и OpenAI. | Workers, D1, Vectorize | Medium | Stable | Medium |
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | Realtime messaging app с RAG и agents. | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Cloudflare-native персональная система знаний с Memos API и MCP subset. | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
+| [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | Ядро долгосрочной памяти для AI clients с плановым извлечением памяти. | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
 
 ## Шаблоны и стартеры
 
@@ -128,6 +132,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [louisbrulenaudet/genai-api](https://github.com/louisbrulenaudet/genai-api) | Шаблон Workers + Gemini API. | Workers, AI Gateway, Hono | Easy | Active | Medium |
 | [nuxt-hub/core](https://github.com/nuxt-hub/core) | Nuxt module для database, KV, blob storage, cache и AI integrations. | D1, KV, R2, Workers AI | Medium | Active | Low |
 | [JSONbored/opennextjs-cli](https://github.com/JSONbored/opennextjs-cli) | CLI/TUI для OpenNext.js на Workers с MCP features. | Workers, OpenNext, MCP | Medium | Active | Low |
+| [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | Self-hosted project manager с Kanban, client requests и встроенным MCP server. | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | Agent-generated Svelte UI, компилируемый на Workers. | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | Маленький WASM runtime для tool-calling transformer. | Workers, WASM | Hard | Active | Low |
 

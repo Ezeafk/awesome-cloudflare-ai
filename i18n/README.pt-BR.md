@@ -6,7 +6,7 @@ Idiomas: [English](../README.md) | [简体中文](README.zh-CN.md) | [Português
 
 Um diretório rigorosamente selecionado de projetos open source de Cloudflare AI / Agent / MCP. Esta não é uma lista genérica de ferramentas de IA; ela inclui apenas projetos com relação clara com implantação, runtime ou infraestrutura de dados da Cloudflare.
 
-Última revisão: 2026-06-30
+Última revisão: 2026-07-04
 
 ## Por que esta lista
 
@@ -80,6 +80,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [Teycir/ArxivExplorer](https://github.com/Teycir/ArxivExplorer) | Busca semântica com IA para artigos do arXiv. | Workers, semantic search | Medium | Active | Medium |
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | Blog na edge com busca por IA e OAuth. | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | Chatbot RAG auditável com guardrails de segurança explícitos. | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
+| [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Pipeline diário de agregação e resumo de notícias de IA movido por Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 
 ## Agents em Workers
 
@@ -97,6 +98,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [marceloeatworld/clopinette-ai](https://github.com/marceloeatworld/clopinette-ai) | Agente multimodal com memória e integrações de bots. | Workers, Durable Objects, Workers AI, AutoRAG | Hard | Active | Medium |
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | Ambiente pessoal de AI agent auto-hospedado na Cloudflare. | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | Agente de pesquisa web que planeja, busca e escreve relatórios com citações. | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
+| [kentcdodds/kody](https://github.com/kentcdodds/kody) | Plataforma experimental de assistente pessoal criada com Workers e MCP. | Workers, MCP, Remix, packages | Hard | Active | Medium |
 
 ## MCP na Cloudflare
 
@@ -110,6 +112,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [dinasaur404/BestReads-MCP-Server](https://github.com/dinasaur404/BestReads-MCP-Server) | Servidor MCP remoto construído com Workers. | Workers, MCP | Medium | Active | Medium |
 | [omarshahine/fastmail-mcp-remote](https://github.com/omarshahine/fastmail-mcp-remote) | MCP remoto para Fastmail com Cloudflare Access OAuth. | Workers, Access OAuth, MCP | Medium | Active | Medium |
 | [miantiao-me/github-stars](https://github.com/miantiao-me/github-stars) | Busca em linguagem natural nos repositórios favoritados do GitHub via MCP. | Workers, MCP, R2, AutoRAG | Medium | Active | Medium |
+| [basgr/cf-webmcp](https://github.com/basgr/cf-webmcp) | Adiciona manifests WebMCP e catálogos de agentes a sites a partir de uma configuração Worker. | Workers, WebMCP, well-known routes | Medium | Active | Low |
 
 ## Armazenamento e memória
 
@@ -120,6 +123,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [synapse-ai-labs/synapse-api](https://github.com/synapse-ai-labs/synapse-api) | API serverless de embeddings com Vectorize e OpenAI. | Workers, D1, Vectorize | Medium | Stable | Medium |
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | App de mensagens em tempo real com RAG e agentes. | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Sistema pessoal de conhecimento nativo da Cloudflare com Memos API e subconjunto MCP. | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
+| [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | Núcleo de memória de longo prazo para clientes de IA com extração programada de memória. | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
 
 ## Templates e starters
 
@@ -128,6 +132,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [louisbrulenaudet/genai-api](https://github.com/louisbrulenaudet/genai-api) | Template Workers + Gemini API. | Workers, AI Gateway, Hono | Easy | Active | Medium |
 | [nuxt-hub/core](https://github.com/nuxt-hub/core) | Módulo Nuxt com banco, KV, blob storage, cache e IA. | D1, KV, R2, Workers AI | Medium | Active | Low |
 | [JSONbored/opennextjs-cli](https://github.com/JSONbored/opennextjs-cli) | CLI/TUI para OpenNext.js em Workers com recursos MCP. | Workers, OpenNext, MCP | Medium | Active | Low |
+| [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | Gerenciador de projetos self-hosted com Kanban, pedidos de clientes e MCP server integrado. | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | UI Svelte gerada por agente e compilada em Workers. | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | Runtime WASM pequeno para transformer com tool-calling. | Workers, WASM | Hard | Active | Low |
 
