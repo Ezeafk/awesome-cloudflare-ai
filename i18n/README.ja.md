@@ -6,7 +6,7 @@
 
 Cloudflare AI / Agent / MCP に関する厳選オープンソースディレクトリです。汎用 AI ツール一覧ではなく、Cloudflare でのデプロイ、ランタイム、データ基盤と明確な関係があるプロジェクトだけを掲載します。
 
-最終確認日: 2026-07-04
+最終確認日: 2026-07-08
 
 ## このリストについて
 
@@ -59,6 +59,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [cloudflare/agents](https://github.com/cloudflare/agents) | AI Agent の構築とデプロイのための公式 SDK。 | Workers, Durable Objects, Workflows | Medium | Active | Low |
 | [cloudflare/ai](https://github.com/cloudflare/ai) | 公式 Workers AI サンプル、デモ、パッケージ。 | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Cloudflare アカウントリソース向け公式 MCP サーバー。 | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
+| [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | Cloudflare サービス向け公式 LangChain 連携。 | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | Workers 向け公式テンプレート、アプリ/API スターター。 | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | Edge ネイティブなリアルタイムチャット公式デモ。 | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler と Workers 開発ツールチェーン。 | Workers, Wrangler | Medium | Active | Low |
@@ -81,6 +82,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | AI 検索と OAuth を備えた Edge ブログ。 | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | 明示的な安全ガードレールを備えた監査可能な RAG チャットボット。 | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Workers で動く日次 AI ニュース集約・要約パイプライン。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
+| [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Miniflux RSS 記事に AI 要約を追加する。 | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 
 ## Workers 上の Agent
 
@@ -99,6 +101,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | Cloudflare にセルフホストする個人向け AI agent 運用環境。 | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | 計画、検索、引用付きレポート作成を行う Web research agent。 | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
 | [kentcdodds/kody](https://github.com/kentcdodds/kody) | Workers と MCP で構築された実験的な個人アシスタントプラットフォーム。 | Workers, MCP, Remix, packages | Hard | Active | Medium |
+| [Celebez/tutorial-cloudflare-agents-bot](https://github.com/Celebez/tutorial-cloudflare-agents-bot) | Agents SDK Telegram bot のステップ式チュートリアル。 | Workers, Pages, Agents SDK | Medium | Active | Low |
 
 ## Cloudflare 上の MCP
 
@@ -135,6 +138,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | Kanban、クライアント依頼、組み込み MCP server を備えた self-hosted プロジェクト管理。 | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | Agent 生成 Svelte UI を Workers でコンパイル。 | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | tool-calling transformer 用の小型 WASM ランタイム。 | Workers, WASM | Hard | Active | Low |
+| [kristianfreeman/cloudflare-retrieval-augmented-generation-example](https://github.com/kristianfreeman/cloudflare-retrieval-augmented-generation-example) | Cloudflare AI tooling を使う最小 RAG example。 | Workers AI, Vectorize, D1 | Medium | Stable | Low |
 
 ## 可観測性と運用
 
@@ -142,6 +146,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 |---|---|---|---|---|---|
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | 複数 Cloudflare アカウントのリクエスト分析パネル。 | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | クラウド環境向け自律システムエンジニアリング CLI Agent。 | Cloudflare support, Workers topics | Hard | Active | Medium |
+| [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | GitHub repos 向け AI duplicate issue detection。 | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
 
 ## 注意して使うもの
 
@@ -150,6 +155,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | プロジェクト | 内容 | Cloudflare スタック | Deploy | Status | Risk |
 |---|---|---|---|---|---|
 | [Vauth/duckgpt](https://github.com/Vauth/duckgpt) | Workers AI 風のモデルアクセスを使うチャットアプリ。 | Workers AI, Workers | Medium | Use with care | High |
+| [hefy2027/cf-manager](https://github.com/hefy2027/cf-manager) | AI 推論管理を備えた Cloudflare 複数アカウント dashboard。 | Workers, D1/R2/KV, AI inference, Cloudflare APIs | Medium | Active | High |
 
 ## 選定基準
 

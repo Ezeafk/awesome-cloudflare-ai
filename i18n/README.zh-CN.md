@@ -6,7 +6,7 @@
 
 一个严格筛选的 Cloudflare AI / Agent / MCP 开源项目导航。这里不是泛 AI 工具大全，只收录与 Cloudflare 部署、运行时或数据基础设施有明确关系的项目。
 
-最后审核：2026-07-04
+最后审核：2026-07-08
 
 ## 为什么做这个列表
 
@@ -59,6 +59,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [cloudflare/agents](https://github.com/cloudflare/agents) | 用于构建和部署 AI Agent 的官方 SDK。 | Workers, Durable Objects, Workflows | Medium | Active | Low |
 | [cloudflare/ai](https://github.com/cloudflare/ai) | 官方 Workers AI 示例、演示和包。 | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | 面向 Cloudflare 账号资源的官方 MCP 服务器。 | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
+| [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | 面向 Cloudflare 服务的官方 LangChain 集成。 | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | 官方 Workers 模板，包含应用和 API starter。 | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | 官方边缘实时聊天演示。 | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler 和 Workers 开发工具链。 | Workers, Wrangler | Medium | Active | Low |
@@ -81,6 +82,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | 带 AI 搜索和 OAuth 的边缘博客。 | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | 带明确安全护栏、可审计的 RAG 聊天机器人。 | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | 基于 Workers 的每日 AI 资讯聚合与摘要生成流水线。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
+| [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | 为 Miniflux RSS 文章自动添加 AI 摘要。 | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 
 ## Workers 上的 Agent
 
@@ -99,6 +101,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | 可自托管在 Cloudflare 上的个人 AI Agent 操作环境。 | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | 会规划、搜索并生成带引用报告的 Web research agent。 | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
 | [kentcdodds/kody](https://github.com/kentcdodds/kody) | 基于 Workers 和 MCP 的实验性个人助手平台。 | Workers, MCP, Remix, packages | Hard | Active | Medium |
+| [Celebez/tutorial-cloudflare-agents-bot](https://github.com/Celebez/tutorial-cloudflare-agents-bot) | Agents SDK Telegram bot 的逐步教程。 | Workers, Pages, Agents SDK | Medium | Active | Low |
 
 ## Cloudflare 上的 MCP
 
@@ -135,6 +138,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | 自托管项目管理器，包含看板、客户请求和内置 MCP server。 | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | 在 Workers 上编译 Agent 生成的 Svelte UI。 | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | 适用于浏览器、Workers 和 Node 的小型 WASM 工具调用 Transformer 运行时。 | Workers, WASM | Hard | Active | Low |
+| [kristianfreeman/cloudflare-retrieval-augmented-generation-example](https://github.com/kristianfreeman/cloudflare-retrieval-augmented-generation-example) | 使用 Cloudflare AI 工具的最小 RAG 示例。 | Workers AI, Vectorize, D1 | Medium | Stable | Low |
 
 ## 可观测性与运维
 
@@ -142,6 +146,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 |---|---|---|---|---|---|
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | Cloudflare 多账号请求分析面板。 | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | 面向云环境的自治系统工程 CLI Agent。 | Cloudflare support, Workers topics | Hard | Active | Medium |
+| [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | 面向 GitHub 仓库的 AI 重复 issue 检测。 | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
 
 ## 谨慎使用
 
@@ -150,6 +155,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | 项目 | 用途 | Cloudflare 技术栈 | 部署 | 状态 | 风险 |
 |---|---|---|---|---|---|
 | [Vauth/duckgpt](https://github.com/Vauth/duckgpt) | 使用 Workers AI 风格模型访问的聊天应用。 | Workers AI, Workers | Medium | Use with care | High |
+| [hefy2027/cf-manager](https://github.com/hefy2027/cf-manager) | 带 AI 推理管理的 Cloudflare 多账号仪表盘。 | Workers, D1/R2/KV, AI inference, Cloudflare APIs | Medium | Active | High |
 
 ## 收录标准
 

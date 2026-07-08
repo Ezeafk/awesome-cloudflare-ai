@@ -6,7 +6,7 @@ Sprachen: [English](../README.md) | [简体中文](README.zh-CN.md) | [Portuguê
 
 Ein streng kuratiertes Verzeichnis für Cloudflare AI / Agent / MCP Open-Source-Projekte. Dies ist keine allgemeine KI-Toolliste, sondern enthält nur Projekte mit klarem Bezug zu Cloudflare-Deployment, Runtime oder Dateninfrastruktur.
 
-Zuletzt geprüft: 2026-07-04
+Zuletzt geprüft: 2026-07-08
 
 ## Warum diese Liste
 
@@ -59,6 +59,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [cloudflare/agents](https://github.com/cloudflare/agents) | Offizielles SDK zum Erstellen und Deployen von AI Agents. | Workers, Durable Objects, Workflows | Medium | Active | Low |
 | [cloudflare/ai](https://github.com/cloudflare/ai) | Offizielle Workers-AI-Beispiele, Demos und Pakete. | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Offizieller MCP-Server für Cloudflare-Account-Ressourcen. | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
+| [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | Offizielle LangChain-Integrationen für Cloudflare-Services. | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | Offizielle Workers-Templates für Apps und APIs. | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | Offizielle Realtime-Chat-Demo für Edge-Apps. | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler und Toolchain für Workers-Entwicklung. | Workers, Wrangler | Medium | Active | Low |
@@ -81,6 +82,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [IchimaruGin728/Gins-Blog](https://github.com/IchimaruGin728/Gins-Blog) | Edge-Blog mit KI-Suche und OAuth. | Workers, D1, R2, KV, Hono | Medium | Active | Medium |
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | Auditierbarer RAG-Chatbot mit expliziten Sicherheits-Guardrails. | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily-AI-News-Aggregation und Zusammenfassungspipeline auf Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
+| [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Fügt Miniflux-RSS-Artikeln KI-Zusammenfassungen hinzu. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 
 ## Agents auf Workers
 
@@ -99,6 +101,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax) | Persönliche AI-Agent-Betriebsumgebung zum Self-Hosting auf Cloudflare. | Workers, Durable Objects, D1, MCP | Hard | Active | Medium |
 | [yukthapriya/web-research-agent](https://github.com/yukthapriya/web-research-agent) | Web-Research-Agent, der plant, sucht und zitierte Berichte schreibt. | Workers AI, Workflows, Durable Objects | Medium | Active | Medium |
 | [kentcdodds/kody](https://github.com/kentcdodds/kody) | Experimentelle persönliche Assistant-Plattform auf Workers und MCP. | Workers, MCP, Remix, packages | Hard | Active | Medium |
+| [Celebez/tutorial-cloudflare-agents-bot](https://github.com/Celebez/tutorial-cloudflare-agents-bot) | Schritt-für-Schritt-Tutorial für einen Agents-SDK-Telegram-Bot. | Workers, Pages, Agents SDK | Medium | Active | Low |
 
 ## MCP auf Cloudflare
 
@@ -135,6 +138,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [danielsyauqi/Seeder](https://github.com/danielsyauqi/Seeder) | Self-hosted Projektmanager mit Kanban, Kundenanfragen und integriertem MCP server. | Workers, D1, R2, MCP, OpenNext | Medium | Active | Medium |
 | [acoyfellow/svelte-edge](https://github.com/acoyfellow/svelte-edge) | Agent-generierte Svelte-UI, auf Workers kompiliert. | Workers, Hono, Workers AI | Medium | Active | Medium |
 | [Geekgineer/needle-rs](https://github.com/Geekgineer/needle-rs) | Kleine WASM-Runtime für tool-calling Transformer. | Workers, WASM | Hard | Active | Low |
+| [kristianfreeman/cloudflare-retrieval-augmented-generation-example](https://github.com/kristianfreeman/cloudflare-retrieval-augmented-generation-example) | Minimales RAG-Beispiel mit Cloudflare-AI-Tools. | Workers AI, Vectorize, D1 | Medium | Stable | Low |
 
 ## Observability und Ops
 
@@ -142,6 +146,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 |---|---|---|---|---|---|
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | Request-Analytics-Panel für mehrere Cloudflare-Accounts. | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | Autonomer Systems-Engineering-CLI-Agent für Cloud-Umgebungen. | Cloudflare support, Workers topics | Hard | Active | Medium |
+| [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | KI-gestützte Erkennung doppelter GitHub-Issues. | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
 
 ## Mit Vorsicht nutzen
 
@@ -150,6 +155,7 @@ Diese Projekte können zum Lernen oder Self-Hosting nützlich sein, enthalten ab
 | Projekt | Zweck | Cloudflare Stack | Deploy | Status | Risk |
 |---|---|---|---|---|---|
 | [Vauth/duckgpt](https://github.com/Vauth/duckgpt) | Chat-App mit Workers-AI-artigem Modellzugriff. | Workers AI, Workers | Medium | Use with care | High |
+| [hefy2027/cf-manager](https://github.com/hefy2027/cf-manager) | Multi-Account-Cloudflare-Dashboard mit AI-Inference-Management. | Workers, D1/R2/KV, AI inference, Cloudflare APIs | Medium | Active | High |
 
 ## Auswahlkriterien
 
