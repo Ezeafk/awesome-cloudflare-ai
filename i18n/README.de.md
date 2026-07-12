@@ -6,7 +6,7 @@ Sprachen: [English](../README.md) | [简体中文](README.zh-CN.md) | [Portuguê
 
 Ein streng kuratiertes Verzeichnis für Cloudflare AI / Agent / MCP Open-Source-Projekte. Dies ist keine allgemeine KI-Toolliste, sondern enthält nur Projekte mit klarem Bezug zu Cloudflare-Deployment, Runtime oder Dateninfrastruktur.
 
-Zuletzt geprüft: 2026-07-08
+Zuletzt geprüft: 2026-07-12
 
 ## Warum diese Liste
 
@@ -60,6 +60,8 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [cloudflare/ai](https://github.com/cloudflare/ai) | Offizielle Workers-AI-Beispiele, Demos und Pakete. | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Offizieller MCP-Server für Cloudflare-Account-Ressourcen. | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
 | [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | Offizielle LangChain-Integrationen für Cloudflare-Services. | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
+| [cloudflare/agents-starter](https://github.com/cloudflare/agents-starter) | Offizielles Starter-Kit zum Bauen von AI Agents auf Cloudflare. | Workers, Durable Objects, Agents SDK | Easy | Active | Low |
+| [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | Führt Sandbox-Codeumgebungen am Cloudflare Edge aus. | Containers, Workers, Sandbox SDK | Medium | Active | Medium |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | Offizielle Workers-Templates für Apps und APIs. | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | Offizielle Realtime-Chat-Demo für Edge-Apps. | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler und Toolchain für Workers-Entwicklung. | Workers, Wrangler | Medium | Active | Low |
@@ -83,6 +85,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | Auditierbarer RAG-Chatbot mit expliziten Sicherheits-Guardrails. | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily-AI-News-Aggregation und Zusammenfassungspipeline auf Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Fügt Miniflux-RSS-Artikeln KI-Zusammenfassungen hinzu. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
+| [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Multi-Provider-KI-Bildgenerator, deploybar auf Cloudflare Pages. | Pages, Hono, serverless APIs | Medium | Active | Medium |
 
 ## Agents auf Workers
 
@@ -127,6 +130,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | Realtime-Messaging-App mit RAG und Agents. | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Cloudflare-natives persönliches Wissenssystem mit Memos API und MCP-Subset. | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
 | [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | Langzeit-Memory-Kernel für AI-Clients mit geplanter Memory-Extraktion. | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
+| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | Cloudflare-native Evernote-Alternative mit MCP-Support. | Workers, D1, R2, MCP | Medium | Active | Medium |
 
 ## Templates und Starter
 
@@ -147,6 +151,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | Request-Analytics-Panel für mehrere Cloudflare-Accounts. | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | Autonomer Systems-Engineering-CLI-Agent für Cloud-Umgebungen. | Cloudflare support, Workers topics | Hard | Active | Medium |
 | [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | KI-gestützte Erkennung doppelter GitHub-Issues. | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
+| [JacobLinCool/d1-manager](https://github.com/JacobLinCool/d1-manager) | Web UI und API für Cloudflare D1 mit KI-Query-Hilfe. | Pages, D1, GPT-assisted SQL | Medium | Active | Medium |
 
 ## Mit Vorsicht nutzen
 

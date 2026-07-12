@@ -6,7 +6,7 @@
 
 一个严格筛选的 Cloudflare AI / Agent / MCP 开源项目导航。这里不是泛 AI 工具大全，只收录与 Cloudflare 部署、运行时或数据基础设施有明确关系的项目。
 
-最后审核：2026-07-08
+最后审核：2026-07-12
 
 ## 为什么做这个列表
 
@@ -60,6 +60,8 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [cloudflare/ai](https://github.com/cloudflare/ai) | 官方 Workers AI 示例、演示和包。 | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | 面向 Cloudflare 账号资源的官方 MCP 服务器。 | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
 | [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | 面向 Cloudflare 服务的官方 LangChain 集成。 | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
+| [cloudflare/agents-starter](https://github.com/cloudflare/agents-starter) | 用于在 Cloudflare 上构建 AI Agent 的官方 starter kit。 | Workers, Durable Objects, Agents SDK | Easy | Active | Low |
+| [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | 在 Cloudflare edge 上运行沙盒代码环境。 | Containers, Workers, Sandbox SDK | Medium | Active | Medium |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | 官方 Workers 模板，包含应用和 API starter。 | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | 官方边缘实时聊天演示。 | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler 和 Workers 开发工具链。 | Workers, Wrangler | Medium | Active | Low |
@@ -83,6 +85,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | 带明确安全护栏、可审计的 RAG 聊天机器人。 | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | 基于 Workers 的每日 AI 资讯聚合与摘要生成流水线。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | 为 Miniflux RSS 文章自动添加 AI 摘要。 | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
+| [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | 可部署到 Cloudflare Pages 的多 provider AI 图片生成器。 | Pages, Hono, serverless APIs | Medium | Active | Medium |
 
 ## Workers 上的 Agent
 
@@ -127,6 +130,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | 带 RAG 和 Agent 的实时消息应用。 | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Cloudflare 原生个人知识系统，支持 Memos API 和 MCP 子集。 | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
 | [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | 面向 AI 客户端的长期记忆内核，支持定时记忆抽取。 | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
+| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | Cloudflare 原生、支持 MCP 的开源印象笔记替代品。 | Workers, D1, R2, MCP | Medium | Active | Medium |
 
 ## 模板与脚手架
 
@@ -147,6 +151,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | Cloudflare 多账号请求分析面板。 | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | 面向云环境的自治系统工程 CLI Agent。 | Cloudflare support, Workers topics | Hard | Active | Medium |
 | [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | 面向 GitHub 仓库的 AI 重复 issue 检测。 | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
+| [JacobLinCool/d1-manager](https://github.com/JacobLinCool/d1-manager) | 带 AI 查询辅助的 Cloudflare D1 Web UI 和 API。 | Pages, D1, GPT-assisted SQL | Medium | Active | Medium |
 
 ## 谨慎使用
 

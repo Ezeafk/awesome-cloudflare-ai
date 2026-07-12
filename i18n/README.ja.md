@@ -6,7 +6,7 @@
 
 Cloudflare AI / Agent / MCP に関する厳選オープンソースディレクトリです。汎用 AI ツール一覧ではなく、Cloudflare でのデプロイ、ランタイム、データ基盤と明確な関係があるプロジェクトだけを掲載します。
 
-最終確認日: 2026-07-08
+最終確認日: 2026-07-12
 
 ## このリストについて
 
@@ -60,6 +60,8 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [cloudflare/ai](https://github.com/cloudflare/ai) | 公式 Workers AI サンプル、デモ、パッケージ。 | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Cloudflare アカウントリソース向け公式 MCP サーバー。 | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
 | [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | Cloudflare サービス向け公式 LangChain 連携。 | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
+| [cloudflare/agents-starter](https://github.com/cloudflare/agents-starter) | Cloudflare 上で AI agents を構築する公式 starter kit。 | Workers, Durable Objects, Agents SDK | Easy | Active | Low |
+| [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | Cloudflare edge で sandboxed code environments を実行する。 | Containers, Workers, Sandbox SDK | Medium | Active | Medium |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | Workers 向け公式テンプレート、アプリ/API スターター。 | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | Edge ネイティブなリアルタイムチャット公式デモ。 | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler と Workers 開発ツールチェーン。 | Workers, Wrangler | Medium | Active | Low |
@@ -83,6 +85,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | 明示的な安全ガードレールを備えた監査可能な RAG チャットボット。 | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Workers で動く日次 AI ニュース集約・要約パイプライン。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Miniflux RSS 記事に AI 要約を追加する。 | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
+| [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Cloudflare Pages にデプロイ可能な multi-provider AI image generator。 | Pages, Hono, serverless APIs | Medium | Active | Medium |
 
 ## Workers 上の Agent
 
@@ -127,6 +130,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | RAG と Agent を備えたリアルタイムメッセージアプリ。 | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Memos API と MCP subset を備えた Cloudflare-native 個人知識システム。 | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
 | [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | スケジュールされた記憶抽出に対応する AI クライアント向け長期記憶カーネル。 | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
+| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | MCP 対応の Cloudflare-native Evernote 代替。 | Workers, D1, R2, MCP | Medium | Active | Medium |
 
 ## テンプレートとスターター
 
@@ -147,6 +151,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | 複数 Cloudflare アカウントのリクエスト分析パネル。 | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | クラウド環境向け自律システムエンジニアリング CLI Agent。 | Cloudflare support, Workers topics | Hard | Active | Medium |
 | [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | GitHub repos 向け AI duplicate issue detection。 | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
+| [JacobLinCool/d1-manager](https://github.com/JacobLinCool/d1-manager) | AI query help 付き Cloudflare D1 の Web UI と API。 | Pages, D1, GPT-assisted SQL | Medium | Active | Medium |
 
 ## 注意して使うもの
 

@@ -6,7 +6,7 @@
 
 Строго отобранный каталог open-source проектов Cloudflare AI / Agent / MCP. Это не общий список AI-инструментов: сюда входят только проекты с явной связью с деплоем, runtime или data-инфраструктурой Cloudflare.
 
-Последняя проверка: 2026-07-08
+Последняя проверка: 2026-07-12
 
 ## Зачем нужен этот список
 
@@ -60,6 +60,8 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [cloudflare/ai](https://github.com/cloudflare/ai) | Официальные примеры, демо и пакеты Workers AI. | Workers AI, Workers | Easy | Active | Low |
 | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Официальный MCP server для ресурсов аккаунта Cloudflare. | MCP, Workers/KV/R2/DNS APIs | Medium | Active | Medium |
 | [cloudflare/langchain-cloudflare](https://github.com/cloudflare/langchain-cloudflare) | Официальные интеграции LangChain для сервисов Cloudflare. | Workers AI, Vectorize, AI Gateway | Medium | Active | Low |
+| [cloudflare/agents-starter](https://github.com/cloudflare/agents-starter) | Официальный starter kit для создания AI agents на Cloudflare. | Workers, Durable Objects, Agents SDK | Easy | Active | Low |
+| [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | Запускает sandboxed code environments на Cloudflare edge. | Containers, Workers, Sandbox SDK | Medium | Active | Medium |
 | [cloudflare/templates](https://github.com/cloudflare/templates) | Официальные Workers templates для приложений и API. | Workers, Pages, D1, KV, R2 | Easy | Active | Low |
 | [cloudflare/workers-chat-demo](https://github.com/cloudflare/workers-chat-demo) | Официальное realtime chat demo для edge-приложений. | Workers, Durable Objects | Medium | Active | Medium |
 | [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) | Wrangler и toolchain для разработки Workers. | Workers, Wrangler | Medium | Active | Low |
@@ -83,6 +85,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [arusso-aboutcloud/aboutcloud-search](https://github.com/arusso-aboutcloud/aboutcloud-search) | Аудируемый RAG-чатбот с явными safety guardrails. | Workers AI, Vectorize, D1, Workers | Medium | Active | Medium |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily pipeline для агрегации и суммаризации AI-новостей на Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Добавляет AI-сводки к RSS-статьям Miniflux. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
+| [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Multi-provider AI image generator, deployable на Cloudflare Pages. | Pages, Hono, serverless APIs | Medium | Active | Medium |
 
 ## Agents на Workers
 
@@ -127,6 +130,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [adam0white/MessageAI](https://github.com/adam0white/MessageAI) | Realtime messaging app с RAG и agents. | Workers, Durable Objects, Vectorize, Workers AI | Hard | Active | Medium |
 | [realchendahuang/FlareMo](https://github.com/realchendahuang/FlareMo) | Cloudflare-native персональная система знаний с Memos API и MCP subset. | Workers, D1, R2, Access, MCP | Easy | Active | Medium |
 | [wusaki0723/Aelios](https://github.com/wusaki0723/Aelios) | Ядро долгосрочной памяти для AI clients с плановым извлечением памяти. | Workers, D1, Vectorize, Queues, MCP | Medium | Active | Medium |
+| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | Cloudflare-native альтернатива Evernote с поддержкой MCP. | Workers, D1, R2, MCP | Medium | Active | Medium |
 
 ## Шаблоны и стартеры
 
@@ -147,6 +151,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [PoemMisty/CF-Request-Analytics-Panel](https://github.com/PoemMisty/CF-Request-Analytics-Panel) | Request analytics panel для нескольких Cloudflare accounts. | Workers, analytics APIs | Medium | Active | Medium |
 | [bgdnvk/clanker](https://github.com/bgdnvk/clanker) | Autonomous systems engineering CLI agent для cloud environments. | Cloudflare support, Workers topics | Hard | Active | Medium |
 | [alexpovel/issuedigger](https://github.com/alexpovel/issuedigger) | AI-поиск duplicate issues для GitHub repos. | Workers, Queues, Vectorize, Workers AI | Medium | Active | Medium |
+| [JacobLinCool/d1-manager](https://github.com/JacobLinCool/d1-manager) | Web UI и API для Cloudflare D1 с AI query help. | Pages, D1, GPT-assisted SQL | Medium | Active | Medium |
 
 ## Использовать с осторожностью
 
