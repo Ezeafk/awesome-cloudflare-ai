@@ -86,6 +86,7 @@ Guia de inclusão: 8-10 = recomendado, 6-7 = aceitável com ressalvas, 4-5 = use
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Pipeline diário de agregação e resumo de notícias de IA movido por Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Adiciona resumos de IA a artigos RSS no Miniflux. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 | [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Gerador de imagens por IA multi-provider implantável no Cloudflare Pages. | Pages, Hono, serverless APIs | Medium | Active | Medium |
+| [knowtific/helppuff](https://github.com/knowtific/helppuff) | Widget de chat com IA auto-hospedado para sites: RAG sobre um crawl do próprio site, transferência para chat ao vivo, painel de leads; implantado com um comando de CLI. | Workers, Workers AI, D1, Vectorize, KV, Durable Objects, Workflows | Easy | Active | Medium |
 
 ## Agents em Workers
 
