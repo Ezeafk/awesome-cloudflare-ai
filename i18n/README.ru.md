@@ -86,6 +86,7 @@ Cloudflare Workers, Pages, D1, KV, R2, Vectorize, Durable Objects, Workers AI, A
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily pipeline для агрегации и суммаризации AI-новостей на Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Добавляет AI-сводки к RSS-статьям Miniflux. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 | [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Multi-provider AI image generator, deployable на Cloudflare Pages. | Pages, Hono, serverless APIs | Medium | Active | Medium |
+| [knowtific/helppuff](https://github.com/knowtific/helppuff) | Самостоятельно размещаемый AI-чат-виджет для сайтов: RAG по краулу сайта, передача в живой чат, панель лидов; разворачивается одной CLI-командой. | Workers, Workers AI, D1, Vectorize, KV, Durable Objects, Workflows | Easy | Active | Medium |
 
 ## Agents на Workers
 

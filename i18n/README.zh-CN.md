@@ -86,6 +86,7 @@ Cloudflare Workers、Pages、D1、KV、R2、Vectorize、Durable Objects、Worker
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | 基于 Workers 的每日 AI 资讯聚合与摘要生成流水线。 | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | 为 Miniflux RSS 文章自动添加 AI 摘要。 | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 | [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | 可部署到 Cloudflare Pages 的多 provider AI 图片生成器。 | Pages, Hono, serverless APIs | Medium | Active | Medium |
+| [knowtific/helppuff](https://github.com/knowtific/helppuff) | 自托管的网站 AI 客服聊天组件：基于网站抓取内容的 RAG、转人工实时聊天、线索管理后台；一条 CLI 命令即可部署。 | Workers, Workers AI, D1, Vectorize, KV, Durable Objects, Workflows | Easy | Active | Medium |
 
 ## Workers 上的 Agent
 

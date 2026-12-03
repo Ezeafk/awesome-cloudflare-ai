@@ -86,6 +86,7 @@ Aufnahmeleitlinie: 8-10 = empfohlen, 6-7 = akzeptabel mit Hinweisen, 4-5 = use w
 | [justlovemaki/CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily) | Daily-AI-News-Aggregation und Zusammenfassungspipeline auf Workers. | Workers, KV, Gemini/OpenAI-compatible APIs, GitHub Pages | Medium | Active | Medium |
 | [zhu327/miniflux-ai](https://github.com/zhu327/miniflux-ai) | Fügt Miniflux-RSS-Artikeln KI-Zusammenfassungen hinzu. | Workers, OpenAI-compatible APIs | Medium | Active | Medium |
 | [WuMingDao/zenith-image-generator](https://github.com/WuMingDao/zenith-image-generator) | Multi-Provider-KI-Bildgenerator, deploybar auf Cloudflare Pages. | Pages, Hono, serverless APIs | Medium | Active | Medium |
+| [knowtific/helppuff](https://github.com/knowtific/helppuff) | Selbst gehostetes KI-Chat-Widget für Websites: RAG über einen Crawl der eigenen Website, Übergabe an Live-Chat, Lead-Dashboard; per CLI-Befehl deploybar. | Workers, Workers AI, D1, Vectorize, KV, Durable Objects, Workflows | Easy | Active | Medium |
 
 ## Agents auf Workers
 
