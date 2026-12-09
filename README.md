@@ -119,6 +119,7 @@ Inclusion guide: 8-10 = recommended, 6-7 = acceptable with caveats, 4-5 = use wi
 | [omarshahine/fastmail-mcp-remote](https://github.com/omarshahine/fastmail-mcp-remote) | Fastmail remote MCP server with Cloudflare Access OAuth. | Workers, Access OAuth, MCP | Medium | Active | Medium |
 | [miantiao-me/github-stars](https://github.com/miantiao-me/github-stars) | Natural-language search over GitHub starred repositories via MCP. | Workers, MCP, R2, AutoRAG | Medium | Active | Medium |
 | [basgr/cf-webmcp](https://github.com/basgr/cf-webmcp) | Add WebMCP manifests and agent catalogs to websites from one Worker config. | Workers, WebMCP, well-known routes | Medium | Active | Low |
+| [gyq901545-rgb/edgepost](https://github.com/gyq901545-rgb/edgepost) | Self-hosted mail domain with Webmail, Agent API, prompt-injection sanitizer, and Remote/stdio MCP server. | Workers, Email Routing, D1, R2, Workers AI, MCP | Easy | Active | Low |
 
 ## Storage and Memory
 
